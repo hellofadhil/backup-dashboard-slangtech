@@ -1,0 +1,3929 @@
+[
+  {
+    "foto": "20250819_115202_23.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_075735_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1652482",
+    "longitude": "106.809"
+  },
+  {
+    "foto": "20250821_073716_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1594876",
+    "longitude": "106.8152575"
+  },
+  {
+    "foto": "20250822_073942_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1595193",
+    "longitude": "106.8152479"
+  },
+  {
+    "foto": "20250825_104052_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.15979",
+    "longitude": "106.81524"
+  },
+  {
+    "foto": "20250826_191315_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2062592",
+    "longitude": "106.8302336"
+  },
+  {
+    "foto": "20250827_074135_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250828_074656_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1594741",
+    "longitude": "106.8153155"
+  },
+  {
+    "foto": "20250829_075900_23.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.159992408946036",
+    "longitude": "106.81532045564899"
+  },
+  {
+    "foto": "20250902_073357_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.1102031",
+    "longitude": "107.0277667"
+  },
+  {
+    "foto": "20250903_065348_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250904_073228_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250908_075429_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250909_073839_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_075025_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_074634_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250912_074144_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1594682",
+    "longitude": "106.8152438"
+  },
+  {
+    "foto": "20250916_073433_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250917_073258_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250918_075519_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250919_074808_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250922_081306_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250923_071549_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250924_080339_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250925_074826_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_080406_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250929_073144_23.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_171341_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5742235",
+    "longitude": "106.6322204"
+  },
+  {
+    "foto": "20250820_074307_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.2028682",
+    "longitude": "106.827647"
+  },
+  {
+    "foto": "20250821_074902_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2154395",
+    "longitude": "106.8310911"
+  },
+  {
+    "foto": "20250822_080708_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2153176",
+    "longitude": "106.8312637"
+  },
+  {
+    "foto": "20250825_080912_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.2153779",
+    "longitude": "106.8311717"
+  },
+  {
+    "foto": "20250826_110225_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2153588",
+    "longitude": "106.83124"
+  },
+  {
+    "foto": "20250828_074525_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2153243",
+    "longitude": "106.830559"
+  },
+  {
+    "foto": "20250829_075445_24.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.2150463",
+    "longitude": "106.8312808"
+  },
+  {
+    "foto": "20250901_080450_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.216318",
+    "longitude": "106.825862"
+  },
+  {
+    "foto": "20250903_074224_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.2153768",
+    "longitude": "106.8312748"
+  },
+  {
+    "foto": "20250904_075501_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2153715",
+    "longitude": "106.8312419"
+  },
+  {
+    "foto": "20250908_074802_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.2153326",
+    "longitude": "106.8312497"
+  },
+  {
+    "foto": "20250909_074447_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.2159629",
+    "longitude": "106.830559"
+  },
+  {
+    "foto": "20250910_075741_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.2154925",
+    "longitude": "106.8312063"
+  },
+  {
+    "foto": "20250911_080632_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.2162939",
+    "longitude": "106.8258607"
+  },
+  {
+    "foto": "20250912_075225_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2153345",
+    "longitude": "106.8312328"
+  },
+  {
+    "foto": "20250915_075544_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.2153291",
+    "longitude": "106.8312254"
+  },
+  {
+    "foto": "20250916_074227_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.2152881",
+    "longitude": "106.8311886"
+  },
+  {
+    "foto": "20250917_074945_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.2153907",
+    "longitude": "106.8312509"
+  },
+  {
+    "foto": "20250919_075001_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2154464",
+    "longitude": "106.8312121"
+  },
+  {
+    "foto": "20250922_075015_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2154591",
+    "longitude": "106.8312475"
+  },
+  {
+    "foto": "20250923_080127_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.2159629",
+    "longitude": "106.830559"
+  },
+  {
+    "foto": "20250924_075741_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.2153239",
+    "longitude": "106.8312422"
+  },
+  {
+    "foto": "20250925_075053_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2154041",
+    "longitude": "106.8312045"
+  },
+  {
+    "foto": "20250926_075809_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.2153408",
+    "longitude": "106.8312368"
+  },
+  {
+    "foto": "20250929_075817_24.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.2153931",
+    "longitude": "106.8312371"
+  },
+  {
+    "foto": "20250815_083526_3.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_112000_3.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_103309_3.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1752978",
+    "longitude": "106.8315983"
+  },
+  {
+    "foto": "20250821_091257_3.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1753613",
+    "longitude": "106.8316745"
+  },
+  {
+    "foto": "20250822_082523_3.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1255398",
+    "longitude": "106.9248863"
+  },
+  {
+    "foto": "20250825_075431_3.jpg",
+    "status": 2,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1759073",
+    "longitude": "106.8338485"
+  },
+  {
+    "foto": "20250826_192715_3.jpg",
+    "status": 2,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.1759021",
+    "longitude": "106.8338399"
+  },
+  {
+    "foto": "20250904_074149_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1778091",
+    "longitude": "106.8326143"
+  },
+  {
+    "foto": "20250909_074850_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1758885",
+    "longitude": "106.8338096"
+  },
+  {
+    "foto": "20250910_073758_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.1758508",
+    "longitude": "106.8338633"
+  },
+  {
+    "foto": "20250911_075311_3.jpeg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1758992",
+    "longitude": "106.8338879"
+  },
+  {
+    "foto": "20250912_073835_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1758764",
+    "longitude": "106.8338832"
+  },
+  {
+    "foto": "20250915_065756_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1778492",
+    "longitude": "106.8325988"
+  },
+  {
+    "foto": "20250916_074312_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.175477927929648",
+    "longitude": "106.83350517881257"
+  },
+  {
+    "foto": "20250917_072824_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1779107",
+    "longitude": "106.8325216"
+  },
+  {
+    "foto": "20250918_072523_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1759415",
+    "longitude": "106.8339189"
+  },
+  {
+    "foto": "20250919_072438_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.17594960787333",
+    "longitude": "106.83384167767635"
+  },
+  {
+    "foto": "20250922_073844_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1779331",
+    "longitude": "106.8325023"
+  },
+  {
+    "foto": "20250923_074454_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1758969",
+    "longitude": "106.833896"
+  },
+  {
+    "foto": "20250926_074934_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1778755",
+    "longitude": "106.8325187"
+  },
+  {
+    "foto": "20250929_080155_3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1780296",
+    "longitude": "106.8311928"
+  },
+  {
+    "foto": "20250820_105938_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1760791",
+    "longitude": "106.8301903"
+  },
+  {
+    "foto": "20250821_070117_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1868578",
+    "longitude": "106.826799"
+  },
+  {
+    "foto": "20250822_082637_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1869599",
+    "longitude": "106.8266735"
+  },
+  {
+    "foto": "20250825_080406_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1869971",
+    "longitude": "106.8266682"
+  },
+  {
+    "foto": "20250826_141015_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.1867822",
+    "longitude": "106.82687"
+  },
+  {
+    "foto": "20250827_074141_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.1859221",
+    "longitude": "106.8288445"
+  },
+  {
+    "foto": "20250828_073847_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1868264",
+    "longitude": "106.8267842"
+  },
+  {
+    "foto": "20250829_072109_17.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.186776",
+    "longitude": "106.8268399"
+  },
+  {
+    "foto": "20250902_065535_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.1850851",
+    "longitude": "106.8279778"
+  },
+  {
+    "foto": "20250903_073634_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.1860425",
+    "longitude": "106.8279778"
+  },
+  {
+    "foto": "20250904_070303_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1863321",
+    "longitude": "106.8273991"
+  },
+  {
+    "foto": "20250908_065633_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1858885",
+    "longitude": "106.8286551"
+  },
+  {
+    "foto": "20250909_073149_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.186742",
+    "longitude": "106.8268541"
+  },
+  {
+    "foto": "20250910_080020_17.jpg",
+    "status": 2,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.1857114",
+    "longitude": "106.8283466"
+  },
+  {
+    "foto": "20250911_070631_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1867697",
+    "longitude": "106.8268339"
+  },
+  {
+    "foto": "20250915_065942_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1859464",
+    "longitude": "106.8287457"
+  },
+  {
+    "foto": "20250916_070531_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.185171",
+    "longitude": "106.828413"
+  },
+  {
+    "foto": "20250917_070207_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1867549",
+    "longitude": "106.8269052"
+  },
+  {
+    "foto": "20250919_080508_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1873309",
+    "longitude": "106.8276091"
+  },
+  {
+    "foto": "20250922_074919_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1870118",
+    "longitude": "106.8276091"
+  },
+  {
+    "foto": "20250923_074744_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1857114",
+    "longitude": "106.8283466"
+  },
+  {
+    "foto": "20250925_070238_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1867404",
+    "longitude": "106.8261341"
+  },
+  {
+    "foto": "20250926_073138_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1869263",
+    "longitude": "106.8267932"
+  },
+  {
+    "foto": "20250929_063137_17.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.186789",
+    "longitude": "106.8268882"
+  },
+  {
+    "foto": null,
+    "status": 0,
+    "tanggal": "2025-08-14",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": null,
+    "status": 0,
+    "tanggal": "2025-08-15",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": "20250819_184555_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.1747115",
+    "longitude": "106.8426865"
+  },
+  {
+    "foto": "20250820_080150_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1908581",
+    "longitude": "106.8237595"
+  },
+  {
+    "foto": "20250821_071500_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1913933",
+    "longitude": "106.8231768"
+  },
+  {
+    "foto": "20250822_075432_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1914605",
+    "longitude": "106.8231934"
+  },
+  {
+    "foto": "20250825_123005_1.jpg",
+    "status": 2,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1858429",
+    "longitude": "106.8286891"
+  },
+  {
+    "foto": "20250826_105444_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.192150000000001",
+    "longitude": "106.822685"
+  },
+  {
+    "foto": "20250827_074258_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.1914584",
+    "longitude": "106.8232015"
+  },
+  {
+    "foto": "20250828_073859_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1914187",
+    "longitude": "106.8231798"
+  },
+  {
+    "foto": "20250829_073902_1.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1914075",
+    "longitude": "106.8232066"
+  },
+  {
+    "foto": "20250902_063512_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.1860238",
+    "longitude": "106.8285579"
+  },
+  {
+    "foto": "20250903_073946_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.1859161",
+    "longitude": "106.8287146"
+  },
+  {
+    "foto": "20250904_072633_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1913843",
+    "longitude": "106.8231728"
+  },
+  {
+    "foto": "20250908_072229_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1914264",
+    "longitude": "106.8231752"
+  },
+  {
+    "foto": "20250909_072713_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1913899",
+    "longitude": "106.8231703"
+  },
+  {
+    "foto": "20250910_065812_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_072503_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1914018",
+    "longitude": "106.8231914"
+  },
+  {
+    "foto": "20250912_071637_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1914071",
+    "longitude": "106.8231839"
+  },
+  {
+    "foto": "20250915_070243_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250916_065722_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.191269",
+    "longitude": "106.8232603"
+  },
+  {
+    "foto": "20250917_065937_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250918_065826_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1913591",
+    "longitude": "106.8231956"
+  },
+  {
+    "foto": "20250919_073411_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250922_073900_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1913872",
+    "longitude": "106.8231904"
+  },
+  {
+    "foto": "20250923_072847_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250924_071953_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1917908",
+    "longitude": "106.8232567"
+  },
+  {
+    "foto": "20250925_072707_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1912505",
+    "longitude": "106.8231764"
+  },
+  {
+    "foto": "20250926_075334_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1917807",
+    "longitude": "106.8232558"
+  },
+  {
+    "foto": "20250929_071246_1.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1917882",
+    "longitude": "106.823259"
+  },
+  {
+    "foto": null,
+    "status": 1,
+    "tanggal": "2025-08-14",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": "20250815_083414_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": null,
+    "status": 1,
+    "tanggal": "2025-08-18",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": "20250819_200404_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5175939",
+    "longitude": "106.7759384"
+  },
+  {
+    "foto": "20250820_073320_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1775032",
+    "longitude": "106.8327205"
+  },
+  {
+    "foto": "20250821_070043_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1775191",
+    "longitude": "106.8327313"
+  },
+  {
+    "foto": "20250822_070331_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1775381",
+    "longitude": "106.8327221"
+  },
+  {
+    "foto": "20250825_074958_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1775487",
+    "longitude": "106.8327005"
+  },
+  {
+    "foto": "20250826_122536_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250827_065227_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.1775235",
+    "longitude": "106.8327443"
+  },
+  {
+    "foto": "20250829_065527_7.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1775309",
+    "longitude": "106.8327437"
+  },
+  {
+    "foto": "20250901_074907_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.5176014",
+    "longitude": "106.7759495"
+  },
+  {
+    "foto": "20250902_073452_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.5175998",
+    "longitude": "106.7759505"
+  },
+  {
+    "foto": "20250903_073539_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.5176061",
+    "longitude": "106.7759611"
+  },
+  {
+    "foto": "20250904_064759_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.177546",
+    "longitude": "106.8327501"
+  },
+  {
+    "foto": "20250908_064202_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1775441",
+    "longitude": "106.832709"
+  },
+  {
+    "foto": "20250909_072753_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1790115",
+    "longitude": "106.833623"
+  },
+  {
+    "foto": "20250910_065656_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.1759255",
+    "longitude": "106.8337941"
+  },
+  {
+    "foto": "20250911_070226_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1775571",
+    "longitude": "106.8327511"
+  },
+  {
+    "foto": "20250912_070459_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1775483",
+    "longitude": "106.8327494"
+  },
+  {
+    "foto": "20250915_070354_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1775502",
+    "longitude": "106.8327653"
+  },
+  {
+    "foto": "20250916_070100_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.1775525",
+    "longitude": "106.8327456"
+  },
+  {
+    "foto": "20250917_065233_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1775574",
+    "longitude": "106.8327631"
+  },
+  {
+    "foto": "20250918_070914_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1775512",
+    "longitude": "106.8327445"
+  },
+  {
+    "foto": "20250919_065525_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1775609",
+    "longitude": "106.8327506"
+  },
+  {
+    "foto": "20250922_073600_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1775544",
+    "longitude": "106.8327127"
+  },
+  {
+    "foto": "20250923_064606_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1775576",
+    "longitude": "106.8327405"
+  },
+  {
+    "foto": "20250924_065419_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.177577",
+    "longitude": "106.8327586"
+  },
+  {
+    "foto": "20250925_071950_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1779196",
+    "longitude": "106.832719"
+  },
+  {
+    "foto": "20250926_070148_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1776004",
+    "longitude": "106.8327874"
+  },
+  {
+    "foto": "20250929_064823_7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1775747",
+    "longitude": "106.8327582"
+  },
+  {
+    "foto": null,
+    "status": 0,
+    "tanggal": "2025-08-14",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": "20250815_083305_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_190644_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250820_075657_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_075617_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2305322",
+    "longitude": "106.8238769"
+  },
+  {
+    "foto": "20250822_075714_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.230445",
+    "longitude": "106.823753"
+  },
+  {
+    "foto": "20250825_094457_8.jpg",
+    "status": 2,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.5748334",
+    "longitude": "106.6893529"
+  },
+  {
+    "foto": "20250826_194555_8.jpg",
+    "status": 2,
+    "tanggal": "2025-08-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250828_074829_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250829_075622_8.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250903_072453_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250904_073004_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250908_065830_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250909_074416_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_072405_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_072417_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_072420_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250915_074416_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250916_073733_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250917_074440_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250919_075051_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250922_072926_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250923_081053_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250924_081454_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250925_080553_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_080711_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250929_075403_8.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250815_083138_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250820_073907_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.2305733",
+    "longitude": "106.8238587"
+  },
+  {
+    "foto": "20250821_080953_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250822_072528_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250825_074620_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.2306038",
+    "longitude": "106.8239557"
+  },
+  {
+    "foto": "20250826_121949_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2306061",
+    "longitude": "106.8238021"
+  },
+  {
+    "foto": "20250827_071952_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.2308317",
+    "longitude": "106.8250279"
+  },
+  {
+    "foto": "20250828_075317_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2305849",
+    "longitude": "106.8238231"
+  },
+  {
+    "foto": "20250829_073842_9.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250901_080735_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250902_075150_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250903_074950_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.3178272",
+    "longitude": "106.9182817"
+  },
+  {
+    "foto": "20250904_070241_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2305914",
+    "longitude": "106.8237899"
+  },
+  {
+    "foto": "20250908_065843_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.2320943",
+    "longitude": "106.823468"
+  },
+  {
+    "foto": "20250909_080751_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.2305814",
+    "longitude": "106.8237923"
+  },
+  {
+    "foto": "20250911_075055_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250912_075757_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250915_075725_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250916_081229_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250917_075225_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250919_073505_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2305629",
+    "longitude": "106.8237819"
+  },
+  {
+    "foto": "20250922_073853_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2305377",
+    "longitude": "106.8237917"
+  },
+  {
+    "foto": "20250923_075050_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250924_072331_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250925_075144_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_072412_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250929_075241_9.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250815_083057_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_120057_10.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_073505_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_074102_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250822_074058_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.159848489776195",
+    "longitude": "106.8152293256563"
+  },
+  {
+    "foto": "20250825_074010_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.159830204139574",
+    "longitude": "106.81522760754281"
+  },
+  {
+    "foto": "20250826_191824_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.161198",
+    "longitude": "106.816509"
+  },
+  {
+    "foto": "20250827_074217_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.159777",
+    "longitude": "106.815222"
+  },
+  {
+    "foto": "20250828_074643_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.160017664382963",
+    "longitude": "106.81531967936174"
+  },
+  {
+    "foto": "20250829_075351_10.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1600179743380234",
+    "longitude": "106.81531534655907"
+  },
+  {
+    "foto": "20250902_070433_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.161208653736221",
+    "longitude": "106.81650346794966"
+  },
+  {
+    "foto": "20250903_071422_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.161156205150308",
+    "longitude": "106.81643007572693"
+  },
+  {
+    "foto": "20250904_073346_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.160011416947738",
+    "longitude": "106.81530766821385"
+  },
+  {
+    "foto": "20250908_075601_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250909_074031_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.159978938354879",
+    "longitude": "106.81529960216906"
+  },
+  {
+    "foto": "20250910_075320_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_074721_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.159497803626233",
+    "longitude": "106.8155264995343"
+  },
+  {
+    "foto": "20250912_074156_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.159483792479633",
+    "longitude": "106.81552323859145"
+  },
+  {
+    "foto": "20250915_073758_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1594470934413",
+    "longitude": "106.81550948226757"
+  },
+  {
+    "foto": "20250916_075459_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.159651768763771",
+    "longitude": "106.81542706665056"
+  },
+  {
+    "foto": "20250917_074609_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.159667294454985",
+    "longitude": "106.81531098666646"
+  },
+  {
+    "foto": "20250918_075640_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250919_075022_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250922_075732_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1612312",
+    "longitude": "106.8165126"
+  },
+  {
+    "foto": "20250923_074902_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1609398",
+    "longitude": "106.8163073"
+  },
+  {
+    "foto": "20250924_075052_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1612222",
+    "longitude": "106.8164893"
+  },
+  {
+    "foto": "20250925_074004_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1601004",
+    "longitude": "106.8153284"
+  },
+  {
+    "foto": "20250926_080329_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250929_075102_10.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1604786",
+    "longitude": "106.8154929"
+  },
+  {
+    "foto": "20250819_195531_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_195537_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_195539_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250820_074427_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_081342_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250822_075939_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250825_074145_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250828_075021_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250829_075726_6.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250901_075634_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250902_074318_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250903_075129_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250904_073755_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250908_074217_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250908_074223_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250909_074333_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_074314_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_074603_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250912_074718_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250915_074939_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250916_074311_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250917_073610_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250918_075054_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.18018018018018",
+    "longitude": "106.8371254110114"
+  },
+  {
+    "foto": "20250919_075227_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1857114",
+    "longitude": "106.8283466"
+  },
+  {
+    "foto": "20250922_074239_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1860066",
+    "longitude": "106.8290841"
+  },
+  {
+    "foto": "20250923_074146_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1857114",
+    "longitude": "106.8283466"
+  },
+  {
+    "foto": "20250924_073148_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1856756",
+    "longitude": "106.8294528"
+  },
+  {
+    "foto": "20250925_073840_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1857114",
+    "longitude": "106.8283466"
+  },
+  {
+    "foto": "20250926_074814_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1853803",
+    "longitude": "106.8287153"
+  },
+  {
+    "foto": "20250929_074513_6.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1858968",
+    "longitude": "106.8285885"
+  },
+  {
+    "foto": null,
+    "status": 1,
+    "tanggal": "2025-08-14",
+    "latitude": null,
+    "longitude": null
+  },
+  {
+    "foto": "20250819_105238_11.jpg",
+    "status": 2,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_074733_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.2153162",
+    "longitude": "106.8312514"
+  },
+  {
+    "foto": "20250821_074258_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2153284",
+    "longitude": "106.8312617"
+  },
+  {
+    "foto": "20250822_075347_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2154781",
+    "longitude": "106.8312658"
+  },
+  {
+    "foto": "20250825_073827_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.2102433",
+    "longitude": "106.8325433"
+  },
+  {
+    "foto": "20250826_110000_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2153352",
+    "longitude": "106.8312519"
+  },
+  {
+    "foto": "20250827_073454_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.2153908",
+    "longitude": "106.8312181"
+  },
+  {
+    "foto": "20250828_075021_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2151232",
+    "longitude": "106.831068"
+  },
+  {
+    "foto": "20250829_075035_11.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250901_080625_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.2163239",
+    "longitude": "106.8258586"
+  },
+  {
+    "foto": "20250902_070104_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.4642828",
+    "longitude": "106.8524774"
+  },
+  {
+    "foto": "20250903_074250_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.2154477",
+    "longitude": "106.8312691"
+  },
+  {
+    "foto": "20250904_075104_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2148694",
+    "longitude": "106.8294642"
+  },
+  {
+    "foto": "20250908_073740_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.215373",
+    "longitude": "106.8312833"
+  },
+  {
+    "foto": "20250909_074529_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_075823_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.2144319",
+    "longitude": "106.8310574"
+  },
+  {
+    "foto": "20250911_080126_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250912_075016_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2153318",
+    "longitude": "106.8312287"
+  },
+  {
+    "foto": "20250915_073803_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250916_074045_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.2153582",
+    "longitude": "106.8312228"
+  },
+  {
+    "foto": "20250917_074923_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.2152999",
+    "longitude": "106.8312735"
+  },
+  {
+    "foto": "20250918_075253_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.2141894",
+    "longitude": "106.8303649"
+  },
+  {
+    "foto": "20250919_075016_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.215353",
+    "longitude": "106.8312553"
+  },
+  {
+    "foto": "20250922_073215_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2154057",
+    "longitude": "106.8312184"
+  },
+  {
+    "foto": "20250923_080014_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.2142928",
+    "longitude": "106.8308815"
+  },
+  {
+    "foto": "20250924_075734_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.2142212",
+    "longitude": "106.8304156"
+  },
+  {
+    "foto": "20250925_075041_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2153306",
+    "longitude": "106.8312353"
+  },
+  {
+    "foto": "20250926_075643_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250929_074346_11.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.2150093",
+    "longitude": "106.8312203"
+  },
+  {
+    "foto": "20250815_082739_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_170344_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.8612943",
+    "longitude": "107.5871996"
+  },
+  {
+    "foto": "20250820_073514_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1594338",
+    "longitude": "106.815386"
+  },
+  {
+    "foto": "20250821_073621_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1594605",
+    "longitude": "106.815395"
+  },
+  {
+    "foto": "20250822_073758_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1594268",
+    "longitude": "106.8153839"
+  },
+  {
+    "foto": "20250825_073842_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1594424",
+    "longitude": "106.8153981"
+  },
+  {
+    "foto": "20250826_112433_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.1594267",
+    "longitude": "106.8153838"
+  },
+  {
+    "foto": "20250827_073001_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250828_074527_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1594334",
+    "longitude": "106.8153944"
+  },
+  {
+    "foto": "20250829_075246_12.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.159458",
+    "longitude": "106.815387"
+  },
+  {
+    "foto": "20250902_065531_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.1611474",
+    "longitude": "106.8164923"
+  },
+  {
+    "foto": "20250903_071543_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.1611599",
+    "longitude": "106.8164794"
+  },
+  {
+    "foto": "20250904_073138_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1594413",
+    "longitude": "106.8153971"
+  },
+  {
+    "foto": "20250908_074348_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1613213",
+    "longitude": "106.8165999"
+  },
+  {
+    "foto": "20250909_073852_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1594508",
+    "longitude": "106.8153969"
+  },
+  {
+    "foto": "20250910_073719_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_074444_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1594432",
+    "longitude": "106.8153745"
+  },
+  {
+    "foto": "20250912_074015_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1594636",
+    "longitude": "106.8153703"
+  },
+  {
+    "foto": "20250915_063853_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1594655",
+    "longitude": "106.8153713"
+  },
+  {
+    "foto": "20250916_073401_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.1612124",
+    "longitude": "106.8164859"
+  },
+  {
+    "foto": "20250917_072928_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1594428",
+    "longitude": "106.8153899"
+  },
+  {
+    "foto": "20250918_075308_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1611635",
+    "longitude": "106.8164746"
+  },
+  {
+    "foto": "20250919_074816_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1611345",
+    "longitude": "106.8164762"
+  },
+  {
+    "foto": "20250922_075030_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250923_071906_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1594554",
+    "longitude": "106.8153754"
+  },
+  {
+    "foto": "20250924_074010_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1611475",
+    "longitude": "106.8164534"
+  },
+  {
+    "foto": "20250925_074526_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_075603_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1611413",
+    "longitude": "106.8164576"
+  },
+  {
+    "foto": "20250929_073728_12.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1594555",
+    "longitude": "106.8153728"
+  },
+  {
+    "foto": "20250819_104552_15.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_073341_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.177518",
+    "longitude": "106.8327253"
+  },
+  {
+    "foto": "20250821_072707_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1775172",
+    "longitude": "106.832727"
+  },
+  {
+    "foto": "20250822_071619_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1775036",
+    "longitude": "106.8327509"
+  },
+  {
+    "foto": "20250825_074819_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1775091",
+    "longitude": "106.8327257"
+  },
+  {
+    "foto": "20250826_123717_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.1774923",
+    "longitude": "106.8326609"
+  },
+  {
+    "foto": "20250827_073646_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.1775281",
+    "longitude": "106.8327527"
+  },
+  {
+    "foto": "20250828_070812_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.177514",
+    "longitude": "106.8327901"
+  },
+  {
+    "foto": "20250829_074227_15.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1777826",
+    "longitude": "106.8320077"
+  },
+  {
+    "foto": "20250901_075941_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.1761147",
+    "longitude": "106.8337046"
+  },
+  {
+    "foto": "20250902_074401_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.4808043",
+    "longitude": "106.8419951"
+  },
+  {
+    "foto": "20250903_073657_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.5743786",
+    "longitude": "106.6892239"
+  },
+  {
+    "foto": "20250904_074528_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1775341",
+    "longitude": "106.8327575"
+  },
+  {
+    "foto": "20250908_075906_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1775226",
+    "longitude": "106.8327505"
+  },
+  {
+    "foto": "20250909_075651_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250910_075947_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.1775482",
+    "longitude": "106.8327505"
+  },
+  {
+    "foto": "20250911_075803_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1760459",
+    "longitude": "106.8315786"
+  },
+  {
+    "foto": "20250912_080934_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1775075",
+    "longitude": "106.8327693"
+  },
+  {
+    "foto": "20250915_074010_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1775414",
+    "longitude": "106.8327535"
+  },
+  {
+    "foto": "20250916_075421_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.1774934",
+    "longitude": "106.8325978"
+  },
+  {
+    "foto": "20250917_074645_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1775332",
+    "longitude": "106.8327501"
+  },
+  {
+    "foto": "20250918_074510_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1775457",
+    "longitude": "106.8327797"
+  },
+  {
+    "foto": "20250919_074706_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1775654",
+    "longitude": "106.8327559"
+  },
+  {
+    "foto": "20250922_075559_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1774963",
+    "longitude": "106.8326077"
+  },
+  {
+    "foto": "20250923_080004_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1761223",
+    "longitude": "106.8335258"
+  },
+  {
+    "foto": "20250924_075410_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1775736",
+    "longitude": "106.8327554"
+  },
+  {
+    "foto": "20250925_075759_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_075511_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.17899",
+    "longitude": "106.8330133"
+  },
+  {
+    "foto": "20250929_075526_15.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1761034",
+    "longitude": "106.8323275"
+  },
+  {
+    "foto": "20250815_083955_13.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_095022_13.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1775563",
+    "longitude": "106.8327587"
+  },
+  {
+    "foto": "20250822_082854_13.jpg",
+    "status": 2,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1759038",
+    "longitude": "106.8338218"
+  },
+  {
+    "foto": "20250825_082214_13.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1774372",
+    "longitude": "106.8327207"
+  },
+  {
+    "foto": "20250826_113031_13.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250903_070358_13.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.1758742",
+    "longitude": "106.8338769"
+  },
+  {
+    "foto": "20250904_073948_13.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1777776",
+    "longitude": "106.8326646"
+  },
+  {
+    "foto": "20250909_081135_13.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1774275",
+    "longitude": "106.8327464"
+  },
+  {
+    "foto": "1757899632_WhatsApp Image 2025-09-15 at 08.15.11_32f91a5b.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "1757984830_WhatsApp Image 2025-09-16 at 07.56.55_e9f9f0f3.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "1758070857_WhatsApp Image 2025-09-17 at 07.59.28_ab854cec.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "1758165256_WhatsApp Image 2025-09-18 at 09.11.57_ef1dccc7.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250923_075941_13.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1754259",
+    "longitude": "106.8341958"
+  },
+  {
+    "foto": "20250924_074402_13.jpg",
+    "status": 2,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1759529",
+    "longitude": "106.8339844"
+  },
+  {
+    "foto": "20250926_080356_13.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1778736",
+    "longitude": "106.8325437"
+  },
+  {
+    "foto": "20250815_082402_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_105458_16.jpeg",
+    "status": 2,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_073635_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.2147113",
+    "longitude": "106.8314625"
+  },
+  {
+    "foto": "20250821_072143_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2148278",
+    "longitude": "106.8312667"
+  },
+  {
+    "foto": "20250822_072743_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2147747",
+    "longitude": "106.831381"
+  },
+  {
+    "foto": "20250825_073900_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.215",
+    "longitude": "106.8320151"
+  },
+  {
+    "foto": "20250826_130256_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2146642",
+    "longitude": "106.8312153"
+  },
+  {
+    "foto": "20250827_073241_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.2147969",
+    "longitude": "106.8313493"
+  },
+  {
+    "foto": "20250828_075048_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2147829",
+    "longitude": "106.8311629"
+  },
+  {
+    "foto": "20250829_075036_16.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.2113736",
+    "longitude": "106.8358689"
+  },
+  {
+    "foto": "20250901_080914_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.2163201",
+    "longitude": "106.8258593"
+  },
+  {
+    "foto": "20250902_074352_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250904_074745_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2148659",
+    "longitude": "106.8311684"
+  },
+  {
+    "foto": "20250908_075405_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.214844",
+    "longitude": "106.8310489"
+  },
+  {
+    "foto": "20250909_073616_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1908106",
+    "longitude": "106.8238165"
+  },
+  {
+    "foto": "20250910_072254_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.2144942",
+    "longitude": "106.8313592"
+  },
+  {
+    "foto": "20250911_080040_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.2162942",
+    "longitude": "106.82585"
+  },
+  {
+    "foto": "20250912_073410_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2147438",
+    "longitude": "106.831388"
+  },
+  {
+    "foto": "20250915_073016_16.jpg",
+    "status": 2,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.2162931",
+    "longitude": "106.8258557"
+  },
+  {
+    "foto": "20250916_073133_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.2147511",
+    "longitude": "106.8313901"
+  },
+  {
+    "foto": "20250917_072527_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.214786",
+    "longitude": "106.831404"
+  },
+  {
+    "foto": "20250919_080537_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2165894",
+    "longitude": "106.8309278"
+  },
+  {
+    "foto": "20250922_074143_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2141319",
+    "longitude": "106.8254209"
+  },
+  {
+    "foto": "20250923_080153_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.2159695",
+    "longitude": "106.8299403"
+  },
+  {
+    "foto": "20250924_081122_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.214716",
+    "longitude": "106.8314215"
+  },
+  {
+    "foto": "20250925_073637_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2148934",
+    "longitude": "106.8311526"
+  },
+  {
+    "foto": "20250926_073947_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.2146891",
+    "longitude": "106.8311511"
+  },
+  {
+    "foto": "20250929_073949_16.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.2147985",
+    "longitude": "106.8311051"
+  },
+  {
+    "foto": "20250815_081911_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_192832_18.jpeg",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.2062592",
+    "longitude": "106.8302336"
+  },
+  {
+    "foto": "20250820_074019_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_080606_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2558751",
+    "longitude": "106.9908988"
+  },
+  {
+    "foto": "20250822_072415_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2556648",
+    "longitude": "106.9904104"
+  },
+  {
+    "foto": "20250825_074503_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.2305364",
+    "longitude": "106.8242904"
+  },
+  {
+    "foto": "20250826_111140_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2306171",
+    "longitude": "106.8238069"
+  },
+  {
+    "foto": "20250827_071512_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.2305709",
+    "longitude": "106.8239492"
+  },
+  {
+    "foto": "20250828_071241_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2306469",
+    "longitude": "106.8238224"
+  },
+  {
+    "foto": "20250829_071926_18.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.2332318",
+    "longitude": "106.8233954"
+  },
+  {
+    "foto": "20250901_074643_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.2321573",
+    "longitude": "106.823553"
+  },
+  {
+    "foto": "20250902_073238_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.2328172",
+    "longitude": "106.8237522"
+  },
+  {
+    "foto": "20250904_072003_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2305852",
+    "longitude": "106.8236496"
+  },
+  {
+    "foto": "20250908_072653_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.2305828",
+    "longitude": "106.8237905"
+  },
+  {
+    "foto": "20250910_075548_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.2319763",
+    "longitude": "106.8234407"
+  },
+  {
+    "foto": "20250911_071026_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.2321397",
+    "longitude": "106.8236535"
+  },
+  {
+    "foto": "20250912_080455_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2320506",
+    "longitude": "106.8235547"
+  },
+  {
+    "foto": "20250915_073332_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.2324646",
+    "longitude": "106.8239217"
+  },
+  {
+    "foto": "20250916_075527_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.2305876",
+    "longitude": "106.8237903"
+  },
+  {
+    "foto": "20250917_075626_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.2321252",
+    "longitude": "106.8236531"
+  },
+  {
+    "foto": "20250918_080021_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.2306333",
+    "longitude": "106.8250077"
+  },
+  {
+    "foto": "20250919_071137_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2321884",
+    "longitude": "106.8235447"
+  },
+  {
+    "foto": "20250922_074821_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2305484",
+    "longitude": "106.8239217"
+  },
+  {
+    "foto": "20250923_073008_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.2304908",
+    "longitude": "106.8237204"
+  },
+  {
+    "foto": "20250924_072225_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.2322351",
+    "longitude": "106.8235492"
+  },
+  {
+    "foto": "20250925_074540_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2321349",
+    "longitude": "106.8235655"
+  },
+  {
+    "foto": "20250926_073114_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.2321816",
+    "longitude": "106.8234662"
+  },
+  {
+    "foto": "20250929_075759_18.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.229663",
+    "longitude": "106.8242809"
+  },
+  {
+    "foto": "20250815_081826_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_105401_19.jpg",
+    "status": 2,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_075122_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_075042_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2287044",
+    "longitude": "106.8217093"
+  },
+  {
+    "foto": "20250822_075147_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2290118",
+    "longitude": "106.822078"
+  },
+  {
+    "foto": "20250825_080306_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.2270596",
+    "longitude": "106.8231842"
+  },
+  {
+    "foto": "20250826_123205_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.2292349",
+    "longitude": "106.8250279"
+  },
+  {
+    "foto": "20250827_073320_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.229271",
+    "longitude": "106.8239217"
+  },
+  {
+    "foto": "20250828_074439_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2292349",
+    "longitude": "106.8250279"
+  },
+  {
+    "foto": "20250829_075218_19.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250902_064035_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250903_082745_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.2271884",
+    "longitude": "106.8218746"
+  },
+  {
+    "foto": "20250904_071450_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2302291",
+    "longitude": "106.8239217"
+  },
+  {
+    "foto": "20250908_070843_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.2271197",
+    "longitude": "106.8213406"
+  },
+  {
+    "foto": "20250909_074531_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.2308557",
+    "longitude": "106.8242904"
+  },
+  {
+    "foto": "20250910_072526_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.2293431",
+    "longitude": "106.8217093"
+  },
+  {
+    "foto": "20250911_074132_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.230543",
+    "longitude": "106.8236506"
+  },
+  {
+    "foto": "20250912_072526_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2305364",
+    "longitude": "106.8242904"
+  },
+  {
+    "foto": "20250915_072943_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.2271828",
+    "longitude": "106.8218446"
+  },
+  {
+    "foto": "20250916_072822_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250917_071920_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250918_073631_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.227341",
+    "longitude": "106.8214762"
+  },
+  {
+    "foto": "20250919_074713_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2271384",
+    "longitude": "106.821808"
+  },
+  {
+    "foto": "20250922_072919_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.2275883",
+    "longitude": "106.8218884"
+  },
+  {
+    "foto": "20250923_072114_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.2258423",
+    "longitude": "106.8213406"
+  },
+  {
+    "foto": "20250924_073026_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.2261617",
+    "longitude": "106.8213406"
+  },
+  {
+    "foto": "20250925_073819_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2258423",
+    "longitude": "106.8213406"
+  },
+  {
+    "foto": "20250926_073411_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.2258423",
+    "longitude": "106.8213406"
+  },
+  {
+    "foto": "20250929_072203_19.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.227403",
+    "longitude": "106.8224468"
+  },
+  {
+    "foto": "20250815_083851_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_100955_21.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_085745_21.jpg",
+    "status": 2,
+    "tanggal": "2025-08-20",
+    "latitude": "-6.1858824",
+    "longitude": "106.8286722"
+  },
+  {
+    "foto": "20250821_070501_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.1867728",
+    "longitude": "106.8268639"
+  },
+  {
+    "foto": "20250822_070202_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1863752",
+    "longitude": "106.8278978"
+  },
+  {
+    "foto": "20250825_081028_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.1871588",
+    "longitude": "106.8265661"
+  },
+  {
+    "foto": "20250826_111026_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.1870423",
+    "longitude": "106.8266387"
+  },
+  {
+    "foto": "20250827_070947_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.1868127",
+    "longitude": "106.8268251"
+  },
+  {
+    "foto": "20250828_065917_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1867847",
+    "longitude": "106.8268245"
+  },
+  {
+    "foto": "20250829_071653_21.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1867824",
+    "longitude": "106.8268369"
+  },
+  {
+    "foto": "20250902_065725_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.1857914",
+    "longitude": "106.8286962"
+  },
+  {
+    "foto": "20250903_074646_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.1860257",
+    "longitude": "106.8286251"
+  },
+  {
+    "foto": "20250904_071205_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1868438",
+    "longitude": "106.8268775"
+  },
+  {
+    "foto": "20250908_070635_21.jpg",
+    "status": 2,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1858655",
+    "longitude": "106.8287626"
+  },
+  {
+    "foto": "20250909_072707_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.1867345",
+    "longitude": "106.8269052"
+  },
+  {
+    "foto": "20250910_070339_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.1867781",
+    "longitude": "106.826823"
+  },
+  {
+    "foto": "20250911_070527_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1867746",
+    "longitude": "106.8268423"
+  },
+  {
+    "foto": "20250912_070631_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.1867826",
+    "longitude": "106.8268349"
+  },
+  {
+    "foto": "20250915_070737_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1868097",
+    "longitude": "106.8288576"
+  },
+  {
+    "foto": "20250916_074114_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.186477",
+    "longitude": "106.8296487"
+  },
+  {
+    "foto": "20250917_070524_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1868005",
+    "longitude": "106.8268226"
+  },
+  {
+    "foto": "20250918_072543_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.1867668",
+    "longitude": "106.8268591"
+  },
+  {
+    "foto": "20250922_070649_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1867602",
+    "longitude": "106.8268581"
+  },
+  {
+    "foto": "20250923_070439_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1867685",
+    "longitude": "106.8268358"
+  },
+  {
+    "foto": "20250924_071707_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1867798",
+    "longitude": "106.8268608"
+  },
+  {
+    "foto": "20250925_071145_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.1867771",
+    "longitude": "106.8268439"
+  },
+  {
+    "foto": "20250926_075909_21.jpg",
+    "status": 2,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1859916",
+    "longitude": "106.8287231"
+  },
+  {
+    "foto": "20250929_071825_21.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.186763",
+    "longitude": "106.826858"
+  },
+  {
+    "foto": "20250815_081448_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_100541_22.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "20250820_080342_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_070227_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250822_075011_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.1913807",
+    "longitude": "106.8231948"
+  },
+  {
+    "foto": "20250825_074822_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.186477",
+    "longitude": "106.8296487"
+  },
+  {
+    "foto": "20250826_105320_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "-6.193853",
+    "longitude": "106.8340738"
+  },
+  {
+    "foto": "20250827_074353_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.191389",
+    "longitude": "106.8232032"
+  },
+  {
+    "foto": "20250828_074124_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.1913898",
+    "longitude": "106.8231526"
+  },
+  {
+    "foto": "20250829_073948_22.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.1914301",
+    "longitude": "106.8231743"
+  },
+  {
+    "foto": "20250901_080116_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250902_071535_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.2554909",
+    "longitude": "106.5970868"
+  },
+  {
+    "foto": "20250903_071608_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.2555351",
+    "longitude": "106.5970899"
+  },
+  {
+    "foto": "20250904_074237_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.1918213",
+    "longitude": "106.8232418"
+  },
+  {
+    "foto": "20250908_073849_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.1918386",
+    "longitude": "106.8232252"
+  },
+  {
+    "foto": "20250909_073849_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.191388",
+    "longitude": "106.8231766"
+  },
+  {
+    "foto": "20250910_065928_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.19142",
+    "longitude": "106.8232023"
+  },
+  {
+    "foto": "20250911_074013_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.1917919",
+    "longitude": "106.8232778"
+  },
+  {
+    "foto": "20250912_072819_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.191818",
+    "longitude": "106.823282"
+  },
+  {
+    "foto": "20250915_072616_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.1917327",
+    "longitude": "106.8232376"
+  },
+  {
+    "foto": "20250916_072927_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.191802",
+    "longitude": "106.8232758"
+  },
+  {
+    "foto": "20250917_070035_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.1913925",
+    "longitude": "106.8232019"
+  },
+  {
+    "foto": "20250918_080149_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250919_072854_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.1917882",
+    "longitude": "106.8232359"
+  },
+  {
+    "foto": "20250922_073930_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-22",
+    "latitude": "-6.1913817",
+    "longitude": "106.8231847"
+  },
+  {
+    "foto": "20250923_073430_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "-6.1918112",
+    "longitude": "106.8232546"
+  },
+  {
+    "foto": "20250924_072043_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.1917875",
+    "longitude": "106.8232624"
+  },
+  {
+    "foto": "20250925_074633_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250926_075640_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.1913797",
+    "longitude": "106.823198"
+  },
+  {
+    "foto": "20250929_071334_22.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.1918009",
+    "longitude": "106.8232597"
+  },
+  {
+    "foto": "20250815_081420_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-15",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250819_100402_20.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5806344",
+    "longitude": "106.6880956"
+  },
+  {
+    "foto": "1755650415_Gambar WhatsApp 2025-08-20 pukul 07.36.59_5587bfbf.jpg",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_070213_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.2148065",
+    "longitude": "106.8313889"
+  },
+  {
+    "foto": "20250822_071829_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-22",
+    "latitude": "-6.2148052",
+    "longitude": "106.8313461"
+  },
+  {
+    "foto": "20250825_073648_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.215",
+    "longitude": "106.8320151"
+  },
+  {
+    "foto": "20250826_105448_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-26",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250827_072146_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-27",
+    "latitude": "-6.214761",
+    "longitude": "106.8313113"
+  },
+  {
+    "foto": "20250828_065857_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-28",
+    "latitude": "-6.2149644",
+    "longitude": "106.8311328"
+  },
+  {
+    "foto": "20250829_065836_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.2146897",
+    "longitude": "106.8313162"
+  },
+  {
+    "foto": "20250829_065838_20.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.2146897",
+    "longitude": "106.8313162"
+  },
+  {
+    "foto": "20250901_075658_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-01",
+    "latitude": "-6.4076905",
+    "longitude": "106.9638462"
+  },
+  {
+    "foto": "20250902_063436_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.4545634",
+    "longitude": "106.9617914"
+  },
+  {
+    "foto": "20250903_063446_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-03",
+    "latitude": "-6.4085916",
+    "longitude": "106.9641378"
+  },
+  {
+    "foto": "20250904_064407_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-04",
+    "latitude": "-6.2148416",
+    "longitude": "106.8311219"
+  },
+  {
+    "foto": "20250908_063316_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.2128148",
+    "longitude": "106.8310074"
+  },
+  {
+    "foto": "20250909_072712_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.2148705",
+    "longitude": "106.8313286"
+  },
+  {
+    "foto": "20250910_065652_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250911_074103_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-11",
+    "latitude": "-6.2144631",
+    "longitude": "106.8311001"
+  },
+  {
+    "foto": "20250912_070902_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.2148357",
+    "longitude": "106.831122"
+  },
+  {
+    "foto": "20250915_064851_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-15",
+    "latitude": "-6.2210517",
+    "longitude": "106.831325"
+  },
+  {
+    "foto": "20250916_073907_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.214941",
+    "longitude": "106.8313466"
+  },
+  {
+    "foto": "20250917_064820_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-17",
+    "latitude": "-6.2147646",
+    "longitude": "106.8311222"
+  },
+  {
+    "foto": "20250918_065716_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.2146842",
+    "longitude": "106.8313232"
+  },
+  {
+    "foto": "20250919_073227_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-19",
+    "latitude": "-6.2146363",
+    "longitude": "106.8313404"
+  },
+  {
+    "foto": "20250923_075206_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-23",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250924_072914_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.2148033",
+    "longitude": "106.8309533"
+  },
+  {
+    "foto": "20250925_073919_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-25",
+    "latitude": "-6.2147566",
+    "longitude": "106.8313364"
+  },
+  {
+    "foto": "20250926_080035_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-26",
+    "latitude": "-6.2145594",
+    "longitude": "106.8304656"
+  },
+  {
+    "foto": "20250929_071412_20.jpg",
+    "status": 1,
+    "tanggal": "2025-09-29",
+    "latitude": "-6.2147295",
+    "longitude": "106.8313199"
+  },
+  {
+    "foto": "20250819_084256_25.png",
+    "status": 1,
+    "tanggal": "2025-08-19",
+    "latitude": "-6.5613624",
+    "longitude": "106.7131557"
+  },
+  {
+    "foto": "1755649200_1. LOGO UTAMA.png",
+    "status": 1,
+    "tanggal": "2025-08-20",
+    "latitude": "",
+    "longitude": ""
+  },
+  {
+    "foto": "20250821_094609_25.jpg",
+    "status": 1,
+    "tanggal": "2025-08-21",
+    "latitude": "-6.5746461",
+    "longitude": "106.6892166"
+  },
+  {
+    "foto": "20250825_081752_25.jpg",
+    "status": 1,
+    "tanggal": "2025-08-25",
+    "latitude": "-6.5748175",
+    "longitude": "106.68934"
+  },
+  {
+    "foto": "20250829_073912_25.jpg",
+    "status": 1,
+    "tanggal": "2025-08-29",
+    "latitude": "-6.5748195",
+    "longitude": "106.6893384"
+  },
+  {
+    "foto": "20250902_071156_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-02",
+    "latitude": "-6.5749436",
+    "longitude": "106.6897423"
+  },
+  {
+    "foto": "20250908_070642_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-08",
+    "latitude": "-6.5745719",
+    "longitude": "106.6912164"
+  },
+  {
+    "foto": "20250909_075537_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-09",
+    "latitude": "-6.5748045",
+    "longitude": "106.6893261"
+  },
+  {
+    "foto": "20250910_070044_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-10",
+    "latitude": "-6.574610760867666",
+    "longitude": "106.68926423838506"
+  },
+  {
+    "foto": "20250912_065908_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-12",
+    "latitude": "-6.574806",
+    "longitude": "106.6893314"
+  },
+  {
+    "foto": "20250916_075745_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-16",
+    "latitude": "-6.5748022",
+    "longitude": "106.689328"
+  },
+  {
+    "foto": "20250918_065539_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-18",
+    "latitude": "-6.574605530821918",
+    "longitude": "106.68930238013701"
+  },
+  {
+    "foto": "20250924_075009_25.jpg",
+    "status": 1,
+    "tanggal": "2025-09-24",
+    "latitude": "-6.5759077",
+    "longitude": "106.6897423"
+  }
+]
